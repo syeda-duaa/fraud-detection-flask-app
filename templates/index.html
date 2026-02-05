@@ -1,0 +1,47 @@
+<!-- templates/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fraud Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<h2>Fraud Detection System</h2>
+
+<form method="POST">
+
+    <label>Transaction Amount:</label><br>
+    <input type="number" name="amount" required><br><br>
+
+    <label>Transaction Type:</label><br>
+    <select name="transaction_type" required>
+        <option value="purchase">Purchase</option>
+        <option value="transfer">Transfer</option>
+        <option value="withdrawal">Withdrawal</option>
+    </select><br><br>
+
+    <label>International Transaction?</label><br>
+    <select name="international" required>
+        <option value="yes">Yes</option>
+        <option value="no">No</option>
+    </select><br><br>
+
+    <label>Transaction Hour (0–23):</label><br>
+    <input type="number" name="hour" min="0" max="23" required><br><br>
+
+    <button type="submit">Check Fraud</button>
+
+</form>
+
+{% if result %}
+    {% if result is string %}
+        <p style="color: red;">{{ result }}</p>
+    {% else %}
+        <div class="result-box">
+            <h3>Prediction Result:</h3>
+            <p><strong>Decision:</strong> {{ result.decision }}</p>
+            <p><strong>Risk Score:</strong> {{ result.score }}</p>
+            <p><strong>Risk Level:</strong> {{ result.risk_level }}</p>
+        </div>
+    {% endif %}
+{% endif %}

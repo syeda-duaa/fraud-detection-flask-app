@@ -1,0 +1,54 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    text-align: center;
+}
+
+h1 {
+    color: #222422;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    text-align: center;
+}
+
+form {
+    background: white;
+    padding: 20px;
+    width: 320px;
+    margin: auto;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+button {
+    padding: 8px 16px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.result-box {
+    margin: 20px auto;
+    width: 320px;
+    padding: 15px;
+    border-radius: 8px;
+    color: rgb(70, 2, 64);
+    font-weight: bold;
+     background: rgb(236, 188, 238);
+}
+
+/* Risk colors */
+.low {
+    background-color: #2ecc71;
+}
+
+.medium {
+    background-color: #f1c40f;
+    color: black;
+}
+
+.high {
+    background-color: #e74c3c;
+}
