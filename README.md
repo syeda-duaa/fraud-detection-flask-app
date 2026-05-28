@@ -8,7 +8,7 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
-🔗 *Live Demo:* [LIVE DEMO LINK] *(e.g., https://huggingface.co/spaces/your-username/fraud-detection)*
+🔗 *Live Demo:* [LIVE DEMO LINK] *https://huggingface.co/spaces/syeda-duaa/evanta-cloud-run*
 
 ---
 
